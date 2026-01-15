@@ -1,0 +1,93 @@
+body {
+  background-color: #3f3d3d;
+  color: #fff;
+  padding-top: 70px;
+}
+
+.navbar {
+  background-color: #000 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+.brand-e {
+  color: #0d6efd;
+}
+
+.hero {
+  min-height: 90vh;
+}
+
+.hero-img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #0d6efd;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.bg-light {
+  background-color: #111 !important;
+}
+
+.card {
+  background-color: #111;
+  color: #fff;
+}
+
+.project-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.flyer-img {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.flyer-img:hover {
+  transform: scale(1.05);
+}
+
+.service-card {
+  background-color: #111;
+  padding: 30px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  border: 2px solid red;
+  transform: translateY(-5px);
+}
+
+.service-icon {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.contact-links a {
+  margin: 0 10px;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.contact-links a:hover {
+  color: red;
+}
